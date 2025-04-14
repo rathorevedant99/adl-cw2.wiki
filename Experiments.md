@@ -5,4 +5,5 @@
 - Weight Decay: Nicholas
 - Epoch Variations: Arushi
 - Batch Size: Arushi
-- 
+
+- Data Augmentation: Vedant
